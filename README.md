@@ -39,10 +39,10 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/codemarv42/GeigerOS"><img src="assets/geigeros.jpg" alt="Geiger counter"></a>
-      <h4><a href="https://github.com/codemarv42/GeigerOS">GeigerOS</a></h4>
-      Self-developed Geiger counter, three hardware generations. Touch display, SD logging, Bluetooth and a companion Android app.<br>
-      <sub><code>ESP32</code> <code>High voltage</code> <code>Embedded UI</code> <code>Android</code></sub>
+      <a href="https://github.com/codemarv42/GMZ-Geiger-Counter"><img src="assets/geigeros.jpg" alt="Geiger counter"></a>
+      <h4><a href="https://github.com/codemarv42/GMZ-Geiger-Counter">GMZ Geiger Counter</a></h4>
+      Handheld Geiger counter in three hardware generations, with its own firmware GeigerOS. Jugend forscht regional winner 2021, several devices sold to a laboratory. Two counter tubes, touch display, SD logging, BLE app.<br>
+      <sub><code>ESP32</code> <code>High voltage</code> <code>Embedded UI</code> <code>Jugend forscht</code></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/codemarv42/ExpressLRS"><img src="assets/elrs.jpg" alt="ExpressLRS hardware"></a>
