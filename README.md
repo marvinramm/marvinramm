@@ -1,18 +1,66 @@
-<h3 align="center">A passionate hardware and software developer from Germany</h3>
+<h1 align="center">Hi, I'm Marvin 👋</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=codemarv42&label=Profile%20views&color=0e75b6&style=flat" alt="codemarv42" /> </p>
-
-- 🔭 I’m currently working on [RoboCore](https://github.com/codemarv42/RoboCore)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/marvinramm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="marvinramm" height="30" width="40" /></a>
+<p align="center">
+  <b>Hardware & embedded engineer from Berlin</b><br>
+  I design PCBs, simulate systems and write the firmware that brings them to life.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://ramm-eng.de"><img src="https://img.shields.io/badge/Website-ramm--eng.de-0e0e10?style=flat-square" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/marvinramm"><img src="https://img.shields.io/badge/LinkedIn-marvinramm-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:marvin@ramm-eng.de"><img src="https://img.shields.io/badge/Mail-marvin%40ramm--eng.de-555?style=flat-square&logo=maildotru&logoColor=white" alt="E-Mail"></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=codemarv42&show_icons=true&locale=en&layout=compact" alt="codemarv42" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=codemarv42&show_icons=true&locale=en" alt="codemarv42" /></p>
+### About me
 
+- 🎓 **B.Eng. Microsystems Engineering**, HTW Berlin. Next up: **M.Sc. Computer Engineering** (2027).
+- 🔬 Bachelor's thesis: zero-crossing switching makes mechanical relays last **at least 32× longer**. I built the automated test bench for it from scratch.
+- 🛠️ Work: hardware development, test benches and automation with robot arms.
+- 🏠 Off the clock: self-hosting (Proxmox, Unraid, Home Assistant) and wrenching on motorcycles.
+
+### Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/codemarv42/RLG-Relay-Lasting-Guard"><img src="assets/rlg.jpg" alt="RLG test bench"></a>
+      <h4><a href="https://github.com/codemarv42/RLG-Relay-Lasting-Guard">RLG – Relay Lasting Guard</a></h4>
+      Automated relay lifetime test bench (Bachelor's thesis). Two boards, galvanically isolated via TOSLINK, ESP32 firmware with µs-accurate zero-crossing switching. Result: <b>≥ 32× (resistive) / ≥ 118× (capacitive)</b> longer relay life.<br>
+      <sub><code>ESP32</code> <code>FreeRTOS</code> <code>230 V design</code> <code>Fusion Electronics</code> <code>Data analysis</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/codemarv42/RoboCore"><img src="assets/robocore.jpg" alt="RoboCore robot"></a>
+      <h4><a href="https://github.com/codemarv42/RoboCore">RoboCore</a></h4>
+      Control electronics of a RoboCup Rescue Line robot (team project). Raspberry Pi HAT with ESP32-S3, dual motor driver and power management, plus a custom light sensor bar.<br>
+      <sub><code>ESP32-S3</code> <code>4-layer PCB</code> <code>Raspberry Pi</code> <code>Robotics</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/codemarv42/GeigerOS"><img src="assets/geigeros.jpg" alt="Geiger counter"></a>
+      <h4><a href="https://github.com/codemarv42/GeigerOS">GeigerOS</a></h4>
+      Self-developed Geiger counter, three hardware generations. Touch display, SD logging, Bluetooth and a companion Android app.<br>
+      <sub><code>ESP32</code> <code>High voltage</code> <code>Embedded UI</code> <code>Android</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/codemarv42/ExpressLRS"><img src="assets/elrs.jpg" alt="ExpressLRS hardware"></a>
+      <h4><a href="https://github.com/codemarv42/ExpressLRS">ExpressLRS Hardware</a></h4>
+      Open-source 2.4 GHz TX/RX modules for the ExpressLRS drone radio link. The receiver is a 4-layer board with 0.09 mm traces.<br>
+      <sub><code>RF design</code> <code>ESP32 / ESP8285</code> <code>SX128x</code> <code>Miniaturisation</code></sub>
+    </td>
+  </tr>
+</table>
+
+### Toolbox
+
+| | |
+|---|---|
+| **Hardware** | Schematic & PCB design (2/4-layer), Fusion Electronics, mains-voltage design (IPC-2221), SMD assembly & rework |
+| **Firmware** | C / C++, ESP32 (Arduino, FreeRTOS), AVR, Python |
+| **Simulation & CAD** | Ansys (structural, thermal, FEM/CFD), Fusion 360, tolerance analysis |
+| **Lab** | Test benches, oscilloscope, profilometer & microscopy, measurement automation |
+| **Infrastructure** | Proxmox, Unraid, Docker, OPNsense, Home Assistant |
+
+<p align="center"><sub>More about me and my projects at <a href="https://ramm-eng.de">ramm-eng.de</a></sub></p>
