@@ -47,7 +47,7 @@
     <td width="50%" valign="top">
       <a href="https://github.com/marvinramm/NanoBot"><img src="assets/nanobot.jpg" alt="NanoBot robot"></a>
       <h4><a href="https://github.com/marvinramm/NanoBot">NanoBot</a></h4>
-      My own RoboCup Junior Rescue Line robot, built in two revisions. The PCB is the chassis: ESP32, eight light sensors, colour and ToF sensors, gyro, gripper arm, plus its own firmware NanoOS.<br>
+      Autonomous robot for RoboCup Junior Rescue Line. I designed the electronics, the 3D-printed mechanics and the firmware myself, over two revisions. The <b>PCB is the chassis</b> and carries an ESP32, 8 light sensors, colour and ToF sensors, a gyro and a servo gripper. The firmware, NanoOS, handles gaps, green markers, ramps and obstacles.<br>
       <sub><code>ESP32</code> <code>2-layer PCB</code> <code>Robotics</code> <code>3D printing</code></sub>
     </td>
   </tr>
