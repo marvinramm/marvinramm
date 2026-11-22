@@ -45,10 +45,10 @@
       <sub><code>ESP32</code> <code>High voltage</code> <code>Embedded UI</code> <code>Jugend forscht</code></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/codemarv42/ExpressLRS"><img src="assets/elrs.jpg" alt="ExpressLRS hardware"></a>
-      <h4><a href="https://github.com/codemarv42/ExpressLRS">ExpressLRS Hardware</a></h4>
-      Open-source 2.4 GHz TX/RX modules for the ExpressLRS drone radio link. The receiver is a 4-layer board with 0.09 mm traces.<br>
-      <sub><code>RF design</code> <code>ESP32 / ESP8285</code> <code>SX128x</code> <code>Miniaturisation</code></sub>
+      <a href="https://github.com/marvinramm/NanoBot"><img src="assets/nanobot.jpg" alt="NanoBot robot"></a>
+      <h4><a href="https://github.com/marvinramm/NanoBot">NanoBot</a></h4>
+      My own RoboCup Junior Rescue Line robot, built in two revisions. The PCB is the chassis: ESP32, eight light sensors, colour and ToF sensors, gyro, gripper arm, plus its own firmware NanoOS.<br>
+      <sub><code>ESP32</code> <code>2-layer PCB</code> <code>Robotics</code> <code>3D printing</code></sub>
     </td>
   </tr>
 </table>
