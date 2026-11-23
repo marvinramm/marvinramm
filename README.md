@@ -15,10 +15,10 @@
 
 ### About me
 
-- 🎓 **B.Eng. Microsystems Engineering**, HTW Berlin. Next up: **M.Sc. Computer Engineering** (2027).
-- 🔬 Bachelor's thesis: zero-crossing switching makes mechanical relays last **at least 32× longer**. I built the automated test bench for it from scratch.
-- 🛠️ Work: hardware development, test benches and automation with robot arms.
-- 🏠 Off the clock: self-hosting (Proxmox, Unraid, Home Assistant) and wrenching on motorcycles.
+- 🎓 **B.Eng. Microsystems Engineering**, HTW Berlin. Next up: **M.Sc. Computer Engineering** (2027)
+- 🔬 Bachelor's thesis: zero-crossing switching makes mechanical relays last **at least 32× longer**. I built the automated test bench for it from scratch
+- 🛠️ Work: hardware development, test benches and automation with robot arms
+- 🏠 Off the clock: self-hosting (Proxmox, Unraid, Home Assistant) and wrenching on motorcycles
 
 ### Featured projects
 
