@@ -25,22 +25,22 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/codemarv42/RLG-Relay-Lasting-Guard"><img src="assets/rlg.jpg" alt="RLG test bench"></a>
-      <h4><a href="https://github.com/codemarv42/RLG-Relay-Lasting-Guard">RLG – Relay Lasting Guard</a></h4>
+      <a href="https://github.com/marvinramm/RLG-Relay-Lasting-Guard"><img src="assets/rlg.jpg" alt="RLG test bench"></a>
+      <h4><a href="https://github.com/marvinramm/RLG-Relay-Lasting-Guard">RLG – Relay Lasting Guard</a></h4>
       Automated relay lifetime test bench (Bachelor's thesis). Two boards, galvanically isolated via TOSLINK, ESP32 firmware with µs-accurate zero-crossing switching. Result: <b>≥ 32× (resistive) / ≥ 118× (capacitive)</b> longer relay life.<br>
       <sub><code>ESP32</code> <code>FreeRTOS</code> <code>230 V design</code> <code>Fusion Electronics</code> <code>Data analysis</code></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/codemarv42/RoboCore"><img src="assets/robocore.jpg" alt="RoboCore robot"></a>
-      <h4><a href="https://github.com/codemarv42/RoboCore">RoboCore</a></h4>
+      <a href="https://github.com/marvinramm/RoboCore"><img src="assets/robocore.jpg" alt="RoboCore robot"></a>
+      <h4><a href="https://github.com/marvinramm/RoboCore">RoboCore</a></h4>
       Control electronics of a RoboCup Rescue Line robot (team project). Raspberry Pi HAT with ESP32-S3, dual motor driver and power management, plus a custom light sensor bar.<br>
       <sub><code>ESP32-S3</code> <code>4-layer PCB</code> <code>Raspberry Pi</code> <code>Robotics</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/codemarv42/GMZ-Geiger-Counter"><img src="assets/geigeros.jpg" alt="Geiger counter"></a>
-      <h4><a href="https://github.com/codemarv42/GMZ-Geiger-Counter">GMZ Geiger Counter</a></h4>
+      <a href="https://github.com/marvinramm/GMZ-Geiger-Counter"><img src="assets/geigeros.jpg" alt="Geiger counter"></a>
+      <h4><a href="https://github.com/marvinramm/GMZ-Geiger-Counter">GMZ Geiger Counter</a></h4>
       Handheld Geiger counter in three hardware generations, with its own firmware GeigerOS. Jugend forscht regional winner 2021, several devices sold to a laboratory. Two counter tubes, touch display, SD logging, BLE app.<br>
       <sub><code>ESP32</code> <code>High voltage</code> <code>Embedded UI</code> <code>Jugend forscht</code></sub>
     </td>
